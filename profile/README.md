@@ -17,3 +17,4 @@ AI , SW
 - [chifuyu74](https://github.com/chifuyu74)
 - [mark42](https://github.com/Mark-42ko)
 - [jengjin](https://github.com/jengjin)
+- [hothuuk](https://github.com/hothuuk)
